@@ -227,7 +227,25 @@ now as we can see our current working branch is "newone"
 
 ## Log command
 
+The `git log` command is used to display a history of commits in a Git repository. By default, it displays the commit hash, author, date, and commit message for each commit in reverse chronological order (i.e., most recent first).
 
+<img width="413" alt="image" src="https://user-images.githubusercontent.com/69083072/219376213-695187c7-7303-4565-85c1-7b7e8b802bd4.png">
+
+Here are some common options that can be used with the git log command:
+
+`--oneline`: Displays each commit on a single line, using a compact format that includes only the commit hash and the first line of the commit message.
+
+`--graph`: Displays the commit history as a text-based graph, showing the branching and merging of different branches in the repository.
+
+`--author=<name>`: Displays only the commits made by the specified author.
+
+`--since=<date>`: Displays only the commits made since the specified date.
+
+`--until=<date>`: Displays only the commits made until the specified date.
+
+`--grep=<pattern>`: Displays only the commits whose commit message matches the specified pattern.
+
+`--pretty=<format>`: Specifies a custom output format for the log. Some common format placeholders include %h for the commit hash, %an for the author name, %ad for the commit date, and %s for the commit message subject.
 
 ## Reset and Revert
 
